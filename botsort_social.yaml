@@ -1,0 +1,37 @@
+tracker_type: botsort
+
+# -----------------------------
+# Detection association
+# -----------------------------
+track_high_thresh: 0.30
+track_low_thresh: 0.10
+
+# Don't create new IDs too easily
+new_track_thresh: 0.45
+
+# -----------------------------
+# Occlusion handling
+# -----------------------------
+# Keep lost persons alive during overlap (at 25 FPS, 75 = 3 seconds)
+track_buffer: 75
+
+# Matching
+match_thresh: 0.85
+fuse_score: True
+
+# -----------------------------
+# Camera
+# -----------------------------
+# Fixed CCTV
+gmc_method: none
+
+# -----------------------------
+# Re-identification
+# -----------------------------
+# Appearance ReID
+with_reid: True
+model: auto
+
+# ReID matching
+proximity_thresh: 0.50
+appearance_thresh: 0.85
